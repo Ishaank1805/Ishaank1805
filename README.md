@@ -14,7 +14,7 @@ I work on **NLP**, **mechanistic interpretability**, **dense information retriev
 | Repository | Overview |
 |---|---|
 | [modality-safety-gap](https://github.com/Ishaank1805/modality-safety-gap) | Mechanistic investigation of cross-modal safety alignment gaps across text, image, audio, and video in multimodal LLMs |
-| [lgsm-screenplay-salience](https://github.com/Ishaank1805/lgsm-screenplay-salience) | Linguistically-grounded scene salience analysis in movie screenplays |
+| [lgsm-screenplay-salience](https://github.com/Ishaank1805/lgsm-screenplay-salience) | Linguistically-grounded scene salience analysis in movie screenplays (EMNLP 2026 Oral) |
 | [Span-Consistency-Network](https://github.com/Ishaank1805/Span-Consistency-Network) | Span-Consistency Network with Cross-Marker Attention for structured span extraction |
 | [bloom-aligned-query-dimension-routing](https://github.com/Ishaank1805/bloom-aligned-query-dimension-routing) | Query-adaptive dense retrieval with Bloom-taxonomy priors and per-query dimension routing |
 | [activation-clustering-for-backdoor-detection](https://github.com/Ishaank1805/activation-clustering-for-backdoor-detection) | BadNets backdoor poisoning and Activation Clustering repair pipeline on CIFAR-10 ResNet-18 |
