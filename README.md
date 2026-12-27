@@ -1,92 +1,55 @@
-<img src="./assets/hero.svg" alt="Ishaan Karan — NLP, Mechanistic Interpretability, Dense Retrieval & ML Systems" width="100%" />
+<h1 align="center">Hi, I'm <a href="https://github.com/Ishaank1805">Ishaan Karan</a></h1>
 
-<p align="right">
-  <sub>
-    <a href="https://ishaan-site.vercel.app">portfolio ↗</a>
-    &nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="https://www.linkedin.com/in/ishaan-karan-16432a2a7">linkedin ↗</a>
-    &nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="mailto:Ishaan.karan@research.iiit.ac.in">email ↗</a>
-  </sub>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=580&lines=NLP+%26+Interpretability+Researcher;BTech+CS+%2B+MS+CL+%40+IIIT+Hyderabad;Dense+Retrieval+%26+ML+Systems" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <a href="https://ishaan-site.vercel.app"><img src="https://img.shields.io/badge/Portfolio-1A1B27?style=for-the-badge&logo=vercel&logoColor=7AA2F7" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/ishaan-karan-16432a2a7"><img src="https://img.shields.io/badge/LinkedIn-1A1B27?style=for-the-badge&logo=linkedin&logoColor=7AA2F7" alt="LinkedIn" /></a>
+  <a href="mailto:Ishaan.karan@research.iiit.ac.in"><img src="https://img.shields.io/badge/Email-1A1B27?style=for-the-badge&logo=gmail&logoColor=7AA2F7" alt="Email" /></a>
 </p>
 
 ---
 
-<sub><b>01 / RESEARCH &amp; INTERPRETABILITY</b></sub>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Ishaank1805/lgsm-screenplay-salience"><b>lgsm-screenplay-salience</b></a><br/>
-      <sub>Linguistically-grounded scene salience in movie screenplays.</sub><br/>
-      <sub><code>EMNLP 2026 Oral</code> &nbsp; <code>PyTorch</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Ishaank1805/modality-safety-gap"><b>modality-safety-gap</b></a><br/>
-      <sub>Cross-modal safety alignment gaps across text, image, audio &amp; video.</sub><br/>
-      <sub><code>SAEs</code> &nbsp; <code>Multimodal LLMs</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Ishaank1805/bloom-aligned-query-dimension-routing"><b>bloom-aligned-query-dimension-routing</b></a><br/>
-      <sub>Query-adaptive dense retrieval with per-query dimension routing.</sub><br/>
-      <sub><code>FAISS</code> &nbsp; <code>Matryoshka</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Ishaank1805/Span-Consistency-Network"><b>Span-Consistency-Network</b></a><br/>
-      <sub>Cross-Marker Attention network for structured span extraction.</sub><br/>
-      <sub><code>PyTorch</code> &nbsp; <code>Span Extraction</code></sub>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<sub><b>02 / SYSTEMS &amp; ARCHITECTURES</b></sub>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Ishaank1805/CodeLadder"><b>CodeLadder</b></a><br/>
-      <sub>Risk-controlled model cascades for code generation with guarantees.</sub><br/>
-      <sub><code>Conformal</code> &nbsp; <code>LLM</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Ishaank1805/hospital-ai-model-gateway"><b>hospital-ai-model-gateway</b></a><br/>
-      <sub>Hospital AI model gateway and private clinical LLM routing.</sub><br/>
-      <sub><code>Python</code> &nbsp; <code>Gateway</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Ishaank1805/moe-xsum"><b>moe-xsum</b></a><br/>
-      <sub>Sparse MoE Transformer from scratch with GQA and LoRA experts.</sub><br/>
-      <sub><code>PyTorch</code> &nbsp; <code>LoRA</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Ishaank1805/distributed-task-scheduler"><b>distributed-task-scheduler</b></a><br/>
-      <sub>Priority master-worker scheduler with Raft-style leader election.</sub><br/>
-      <sub><code>Go</code> &nbsp; <code>gRPC</code></sub>
-    </td>
-  </tr>
-</table>
-
-<details>
-<summary><sub><b>03 / ARCHIVE</b> — systems, safety &amp; builds</sub></summary>
-<br/>
-
-| Repository | Note |
-|:---|:---|
-| [`distributed-file-system`](https://github.com/Ishaank1805/distributed-file-system) | C distributed file system with replication and WAL |
-| [`custom-unix-shell`](https://github.com/Ishaank1805/custom-unix-shell) | POSIX-style shell in C with pipelines, redirection, and job control |
-| [`activation-clustering-for-backdoor-detection`](https://github.com/Ishaank1805/activation-clustering-for-backdoor-detection) | BadNets poisoning and Activation Clustering repair on CIFAR-10 |
-| [`visual-refusal-gap`](https://github.com/Ishaank1805/visual-refusal-gap) | Safety refusal direction loss across VLM projectors |
-| [`Transformer-from-Scratch-for-Finnish-English-Machine-Translation`](https://github.com/Ishaank1805/Transformer-from-Scratch-for-Finnish-English-Machine-Translation) | PyTorch Transformer from scratch with RoPE and relative bias |
-| [`trove`](https://github.com/Ishaank1805/trove) | IIIT Hyderabad campus marketplace ([live ↗](https://trove-1.onrender.com)) |
-
-</details>
+### About Me
+- Undergraduate researcher at **LTRC, IIIT Hyderabad** (BTech CS + MS Computational Linguistics)
+- Working on **NLP**, **mechanistic interpretability**, **dense information retrieval**, and **ML / distributed systems**
+- Highlights: **[lgsm-screenplay-salience](https://github.com/Ishaank1805/lgsm-screenplay-salience)** (`EMNLP 2026 Oral`), **[modality-safety-gap](https://github.com/Ishaank1805/modality-safety-gap)**, **[CodeLadder](https://github.com/Ishaank1805/CodeLadder)**, and **[bloom-aligned-query-dimension-routing](https://github.com/Ishaank1805/bloom-aligned-query-dimension-routing)**
 
 ---
 
-<sub><b>STACK</b> &nbsp;&nbsp; Python · C/C++ · Go · TypeScript · SQL · Bash &nbsp; / &nbsp; PyTorch · Transformers · LoRA · CUDA · FAISS · spaCy &nbsp; / &nbsp; Linux · Docker · gRPC · Next.js · Node.js</sub>
+### Selected Projects
+- **[lgsm-screenplay-salience](https://github.com/Ishaank1805/lgsm-screenplay-salience)** — Linguistically-grounded scene salience in movie screenplays (`EMNLP 2026 Oral`)
+- **[modality-safety-gap](https://github.com/Ishaank1805/modality-safety-gap)** — Cross-modal safety alignment gaps across text, image, audio, and video in multimodal LLMs
+- **[bloom-aligned-query-dimension-routing](https://github.com/Ishaank1805/bloom-aligned-query-dimension-routing)** — Query-adaptive dense retrieval with Bloom-taxonomy priors and per-query dimension routing
+- **[Span-Consistency-Network](https://github.com/Ishaank1805/Span-Consistency-Network)** — Cross-Marker Attention network for structured span extraction
+- **[CodeLadder](https://github.com/Ishaank1805/CodeLadder)** — Risk-controlled model cascades for code generation with statistical guarantees
+- **[hospital-ai-model-gateway](https://github.com/Ishaank1805/hospital-ai-model-gateway)** — Hospital AI model gateway and private clinical LLM routing
+- **[moe-xsum](https://github.com/Ishaank1805/moe-xsum)** — Sparse MoE Transformer from scratch with GQA and LoRA experts on XSum
+- **[distributed-task-scheduler](https://github.com/Ishaank1805/distributed-task-scheduler)** — Priority master-worker scheduler in Go with gRPC and Raft-style leader election
+
+---
+
+### Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,c,cpp,go,ts,js,pytorch,scikitlearn,linux,docker,nextjs,nodejs,mongodb,git&theme=dark" alt="Tech Stack Icons" />
+</p>
+
+---
+
+### GitHub Stats
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ishaank1805&theme=tokyonight" alt="Profile Summary" width="96%" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ishaank1805&theme=tokyonight" alt="GitHub Stats" width="47%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ishaank1805&theme=tokyonight" alt="Repos Per Language" width="47%" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ishaank1805&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="62%" />
+</p>
