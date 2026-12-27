@@ -16,16 +16,88 @@
 
 ### Selected Work
 
-| Repository | Area | Description |
-|:---|:---|:---|
-| [`lgsm-screenplay-salience`](https://github.com/Ishaank1805/lgsm-screenplay-salience) | `EMNLP 2026 Oral` | Linguistically-grounded scene salience in movie screenplays |
-| [`modality-safety-gap`](https://github.com/Ishaank1805/modality-safety-gap) | `Interpretability` | Cross-modal safety alignment gaps across text, image, audio, and video |
-| [`bloom-aligned-query-dimension-routing`](https://github.com/Ishaank1805/bloom-aligned-query-dimension-routing) | `Retrieval` | Query-adaptive dense retrieval with per-query dimension routing |
-| [`Span-Consistency-Network`](https://github.com/Ishaank1805/Span-Consistency-Network) | `NLP` | Cross-Marker Attention network for structured span extraction |
-| [`CodeLadder`](https://github.com/Ishaank1805/CodeLadder) | `ML Systems` | Risk-controlled model cascades for code generation |
-| [`hospital-ai-model-gateway`](https://github.com/Ishaank1805/hospital-ai-model-gateway) | `Systems` | Hospital AI model gateway and private clinical LLM routing |
-| [`moe-xsum`](https://github.com/Ishaank1805/moe-xsum) | `Architecture` | Sparse MoE Transformer with GQA and LoRA experts on XSum |
-| [`distributed-task-scheduler`](https://github.com/Ishaank1805/distributed-task-scheduler) | `Systems` | Go + gRPC priority scheduler with Raft-style leader election |
+<table align="center" width="100%">
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/Ishaank1805/lgsm-screenplay-salience">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/lgsm-screenplay-salience-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/cards/lgsm-screenplay-salience-light.svg">
+          <img alt="lgsm-screenplay-salience" src="./assets/cards/lgsm-screenplay-salience-dark.svg" width="100%">
+        </picture>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/Ishaank1805/modality-safety-gap">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/modality-safety-gap-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/cards/modality-safety-gap-light.svg">
+          <img alt="modality-safety-gap" src="./assets/cards/modality-safety-gap-dark.svg" width="100%">
+        </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/Ishaank1805/bloom-aligned-query-dimension-routing">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/bloom-aligned-query-dimension-routing-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/cards/bloom-aligned-query-dimension-routing-light.svg">
+          <img alt="bloom-aligned-query-dimension-routing" src="./assets/cards/bloom-aligned-query-dimension-routing-dark.svg" width="100%">
+        </picture>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/Ishaank1805/Span-Consistency-Network">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/Span-Consistency-Network-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/cards/Span-Consistency-Network-light.svg">
+          <img alt="Span-Consistency-Network" src="./assets/cards/Span-Consistency-Network-dark.svg" width="100%">
+        </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/Ishaank1805/CodeLadder">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/CodeLadder-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/cards/CodeLadder-light.svg">
+          <img alt="CodeLadder" src="./assets/cards/CodeLadder-dark.svg" width="100%">
+        </picture>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/Ishaank1805/hospital-ai-model-gateway">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/hospital-ai-model-gateway-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/cards/hospital-ai-model-gateway-light.svg">
+          <img alt="hospital-ai-model-gateway" src="./assets/cards/hospital-ai-model-gateway-dark.svg" width="100%">
+        </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/Ishaank1805/moe-xsum">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/moe-xsum-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/cards/moe-xsum-light.svg">
+          <img alt="moe-xsum" src="./assets/cards/moe-xsum-dark.svg" width="100%">
+        </picture>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/Ishaank1805/distributed-task-scheduler">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/distributed-task-scheduler-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/cards/distributed-task-scheduler-light.svg">
+          <img alt="distributed-task-scheduler" src="./assets/cards/distributed-task-scheduler-dark.svg" width="100%">
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
 
 <details>
 <summary><sub>More projects &amp; archive</sub></summary>
