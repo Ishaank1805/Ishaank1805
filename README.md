@@ -97,20 +97,67 @@
       </a>
     </td>
   </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/Ishaank1805/distributed-file-system">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/distributed-file-system-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/cards/distributed-file-system-light.svg">
+          <img alt="distributed-file-system" src="./assets/cards/distributed-file-system-dark.svg" width="100%">
+        </picture>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/Ishaank1805/custom-unix-shell">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/custom-unix-shell-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/cards/custom-unix-shell-light.svg">
+          <img alt="custom-unix-shell" src="./assets/cards/custom-unix-shell-dark.svg" width="100%">
+        </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/Ishaank1805/activation-clustering-for-backdoor-detection">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/activation-clustering-for-backdoor-detection-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/cards/activation-clustering-for-backdoor-detection-light.svg">
+          <img alt="activation-clustering-for-backdoor-detection" src="./assets/cards/activation-clustering-for-backdoor-detection-dark.svg" width="100%">
+        </picture>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/Ishaank1805/Transformer-from-Scratch-for-Finnish-English-Machine-Translation">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/Transformer-from-Scratch-for-Finnish-English-Machine-Translation-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/cards/Transformer-from-Scratch-for-Finnish-English-Machine-Translation-light.svg">
+          <img alt="Transformer-from-Scratch-for-Finnish-English-Machine-Translation" src="./assets/cards/Transformer-from-Scratch-for-Finnish-English-Machine-Translation-dark.svg" width="100%">
+        </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/Ishaank1805/llm-as-judge-evaluation">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/llm-as-judge-evaluation-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/cards/llm-as-judge-evaluation-light.svg">
+          <img alt="llm-as-judge-evaluation" src="./assets/cards/llm-as-judge-evaluation-dark.svg" width="100%">
+        </picture>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/Ishaank1805/trove">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/trove-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/cards/trove-light.svg">
+          <img alt="trove" src="./assets/cards/trove-dark.svg" width="100%">
+        </picture>
+      </a>
+    </td>
+  </tr>
 </table>
-
-<details>
-<summary><sub>More projects &amp; archive</sub></summary>
-<br/>
-
-- [`distributed-file-system`](https://github.com/Ishaank1805/distributed-file-system) — C distributed file system with replication and write-ahead logging
-- [`custom-unix-shell`](https://github.com/Ishaank1805/custom-unix-shell) — POSIX-style Unix shell in C with pipelines, redirection, and job control
-- [`activation-clustering-for-backdoor-detection`](https://github.com/Ishaank1805/activation-clustering-for-backdoor-detection) — BadNets poisoning and Activation Clustering repair on CIFAR-10 ResNet-18
-- [`visual-refusal-gap`](https://github.com/Ishaank1805/visual-refusal-gap) — Safety refusal direction loss across VLM projectors
-- [`Transformer-from-Scratch-for-Finnish-English-Machine-Translation`](https://github.com/Ishaank1805/Transformer-from-Scratch-for-Finnish-English-Machine-Translation) — PyTorch Transformer from scratch with RoPE and relative position bias
-- [`trove`](https://github.com/Ishaank1805/trove) — IIIT Hyderabad campus marketplace ([live ↗](https://trove-1.onrender.com))
-
-</details>
 
 <br/>
 
