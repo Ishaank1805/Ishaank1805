@@ -1,5 +1,5 @@
-<svg width="880" height="318" viewBox="0 0 880 318" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect x="0.5" y="0.5" width="879" height="317" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<svg width="880" height="294" viewBox="0 0 880 294" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.5" y="0.5" width="879" height="293" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
   <!-- Titlebar -->
   <line x1="0" y1="36" x2="880" y2="36" stroke="#21262d" stroke-width="1"/>
   <circle cx="22" cy="18" r="5" fill="#30363d"/>
@@ -20,7 +20,7 @@
   <text x="108" y="252" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#484f58">LTRC · HYD, IN</text>
 
   <!-- Vertical divider -->
-  <line x1="216" y1="62" x2="216" y2="288" stroke="#21262d" stroke-width="1"/>
+  <line x1="216" y1="62" x2="216" y2="266" stroke="#21262d" stroke-width="1"/>
 
   <!-- Right neofetch spec sheet -->
   <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13">
@@ -47,15 +47,12 @@
     <text x="248" y="234" fill="#79c0ff" font-weight="600">Systems</text>
     <text x="352" y="234" fill="#c9d1d9">Linux · Docker · gRPC · Protobuf · Next.js · Node.js</text>
 
-    <text x="248" y="258" fill="#79c0ff" font-weight="600">Venue</text>
-    <text x="352" y="258" fill="#c9d1d9">EMNLP 2026 Oral (lgsm-screenplay-salience)</text>
-
-    <text x="248" y="282" fill="#79c0ff" font-weight="600">Site</text>
-    <text x="352" y="282" fill="#8b949e">ishaan-site.vercel.app</text>
+    <text x="248" y="258" fill="#79c0ff" font-weight="600">Site</text>
+    <text x="352" y="258" fill="#8b949e">ishaan-site.vercel.app</text>
   </g>
 
   <!-- Minimal terminal palette blocks -->
-  <g transform="translate(716, 272)">
+  <g transform="translate(716, 248)">
     <rect x="0"  y="0" width="16" height="10" rx="2" fill="#21262d"/>
     <rect x="20" y="0" width="16" height="10" rx="2" fill="#484f58"/>
     <rect x="40" y="0" width="16" height="10" rx="2" fill="#8b949e"/>
