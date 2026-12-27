@@ -1,81 +1,53 @@
 <img src="./assets/banner.svg" alt="Ishaan Karan" width="100%" />
 
-<p align="center">
-  <a href="https://ishaan-site.vercel.app">Portfolio</a>
-  &nbsp;&middot;&nbsp;
-  <a href="https://www.linkedin.com/in/ishaan-karan-16432a2a7">LinkedIn</a>
-  &nbsp;&middot;&nbsp;
-  <a href="mailto:Ishaan.karan@research.iiit.ac.in">Email</a>
+<p align="right">
+  <sub>
+    <a href="https://ishaan-site.vercel.app">portfolio</a>
+    &nbsp;&nbsp;/&nbsp;&nbsp;
+    <a href="https://www.linkedin.com/in/ishaan-karan-16432a2a7">linkedin</a>
+    &nbsp;&nbsp;/&nbsp;&nbsp;
+    <a href="mailto:Ishaan.karan@research.iiit.ac.in">email</a>
+  </sub>
 </p>
 
+BTech Computer Science + MS Computational Linguistics at **IIIT Hyderabad**. Undergraduate researcher at **LTRC**, building interpretable language models, adaptive retrieval methods, and reliable ML systems.
+
 <br/>
-
-Undergraduate researcher at **LTRC, IIIT Hyderabad** (BTech CS + MS Computational Linguistics), working on interpretable NLP, retrieval, and reliable ML systems.
-
----
 
 ### Selected Work
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <p><b>NLP &amp; Interpretability</b></p>
-      <p>
-        <a href="https://github.com/Ishaank1805/lgsm-screenplay-salience"><b>lgsm-screenplay-salience</b></a> <code>EMNLP 2026 Oral</code><br/>
-        <sub>Linguistically-grounded scene salience in movie screenplays.</sub>
-      </p>
-      <p>
-        <a href="https://github.com/Ishaank1805/modality-safety-gap"><b>modality-safety-gap</b></a><br/>
-        <sub>Cross-modal safety alignment gaps in multimodal LLMs.</sub>
-      </p>
-      <p>
-        <a href="https://github.com/Ishaank1805/bloom-aligned-query-dimension-routing"><b>bloom-aligned-query-dimension-routing</b></a><br/>
-        <sub>Query-adaptive dense retrieval with dimension routing.</sub>
-      </p>
-      <p>
-        <a href="https://github.com/Ishaank1805/Span-Consistency-Network"><b>Span-Consistency-Network</b></a><br/>
-        <sub>Cross-Marker Attention for structured span extraction.</sub>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <p><b>Systems &amp; Architectures</b></p>
-      <p>
-        <a href="https://github.com/Ishaank1805/CodeLadder"><b>CodeLadder</b></a><br/>
-        <sub>Risk-controlled model cascades for code generation.</sub>
-      </p>
-      <p>
-        <a href="https://github.com/Ishaank1805/hospital-ai-model-gateway"><b>hospital-ai-model-gateway</b></a><br/>
-        <sub>Hospital AI model gateway and private clinical LLM routing.</sub>
-      </p>
-      <p>
-        <a href="https://github.com/Ishaank1805/moe-xsum"><b>moe-xsum</b></a><br/>
-        <sub>Sparse MoE Transformer with GQA and LoRA experts.</sub>
-      </p>
-      <p>
-        <a href="https://github.com/Ishaank1805/distributed-task-scheduler"><b>distributed-task-scheduler</b></a><br/>
-        <sub>Go + gRPC scheduler with Raft-style leader election.</sub>
-      </p>
-    </td>
-  </tr>
-</table>
+| Repository | Domain | Summary |
+|:---|:---|:---|
+| [`lgsm-screenplay-salience`](https://github.com/Ishaank1805/lgsm-screenplay-salience) | `NLP` | Linguistically-grounded scene salience in movie screenplays — **EMNLP 2026 Oral** |
+| [`modality-safety-gap`](https://github.com/Ishaank1805/modality-safety-gap) | `Interpretability` | Cross-modal safety alignment gaps across text, image, audio, and video in multimodal LLMs |
+| [`bloom-aligned-query-dimension-routing`](https://github.com/Ishaank1805/bloom-aligned-query-dimension-routing) | `Retrieval` | Query-adaptive dense retrieval with Bloom-taxonomy priors and per-query dimension routing |
+| [`Span-Consistency-Network`](https://github.com/Ishaank1805/Span-Consistency-Network) | `NLP` | Cross-Marker Attention network for structured span extraction |
+| [`CodeLadder`](https://github.com/Ishaank1805/CodeLadder) | `ML Systems` | Risk-controlled model cascades for code generation with statistical guarantees |
+| [`hospital-ai-model-gateway`](https://github.com/Ishaank1805/hospital-ai-model-gateway) | `Systems` | Hospital AI model gateway and private clinical LLM routing |
+| [`moe-xsum`](https://github.com/Ishaank1805/moe-xsum) | `Architecture` | Sparse MoE Transformer from scratch with GQA and LoRA experts on XSum |
+| [`distributed-task-scheduler`](https://github.com/Ishaank1805/distributed-task-scheduler) | `Systems` | Master-worker priority scheduler in Go with gRPC and Raft-style leader election |
 
 <details>
-<summary><sub>More projects</sub></summary>
+<summary><sub>Archive &amp; additional work</sub></summary>
 <br/>
 
-- [distributed-file-system](https://github.com/Ishaank1805/distributed-file-system) — C distributed file system with replication and WAL
-- [custom-unix-shell](https://github.com/Ishaank1805/custom-unix-shell) — POSIX-style shell in C with pipelines and job control
-- [activation-clustering-for-backdoor-detection](https://github.com/Ishaank1805/activation-clustering-for-backdoor-detection) — Backdoor defense on CIFAR-10 ResNet-18
-- [visual-refusal-gap](https://github.com/Ishaank1805/visual-refusal-gap) — Safety refusal direction loss in VLM projectors
-- [Transformer-from-Scratch-for-Finnish-English-Machine-Translation](https://github.com/Ishaank1805/Transformer-from-Scratch-for-Finnish-English-Machine-Translation) — PyTorch Transformer with RoPE and relative bias
-- [trove](https://github.com/Ishaank1805/trove) — IIIT Hyderabad campus marketplace ([live](https://trove-1.onrender.com))
+| Repository | Summary |
+|:---|:---|
+| [`distributed-file-system`](https://github.com/Ishaank1805/distributed-file-system) | Distributed file system in C with replication and write-ahead logging |
+| [`custom-unix-shell`](https://github.com/Ishaank1805/custom-unix-shell) | POSIX-style Unix shell in C with pipelines, redirection, and job control |
+| [`activation-clustering-for-backdoor-detection`](https://github.com/Ishaank1805/activation-clustering-for-backdoor-detection) | BadNets poisoning and Activation Clustering repair on CIFAR-10 ResNet-18 |
+| [`visual-refusal-gap`](https://github.com/Ishaank1805/visual-refusal-gap) | Mechanistic study of safety refusal loss across VLM projectors |
+| [`Transformer-from-Scratch-for-Finnish-English-Machine-Translation`](https://github.com/Ishaank1805/Transformer-from-Scratch-for-Finnish-English-Machine-Translation) | PyTorch Transformer from scratch with RoPE and relative position bias |
+| [`trove`](https://github.com/Ishaank1805/trove) | IIIT Hyderabad campus marketplace with real-time chat and AI order assistant ([live](https://trove-1.onrender.com)) |
 
 </details>
 
----
+<br/>
 
 ### Stack
 
-**Languages** &nbsp; Python · C / C++ · Go · TypeScript · SQL · Bash  
-**ML & NLP** &nbsp; PyTorch · Transformers · PEFT / LoRA · CUDA · FAISS · scikit-learn · spaCy  
-**Systems & Web** &nbsp; Linux · Docker · gRPC · Next.js · Node.js · MongoDB
+```text
+languages     Python · C / C++ · Go · TypeScript · SQL · Bash
+ml & nlp      PyTorch · Transformers · PEFT / LoRA · CUDA · FAISS · scikit-learn · spaCy
+systems       Linux · Docker · gRPC · Protocol Buffers · Next.js · Node.js · MongoDB
+```
